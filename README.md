@@ -7,8 +7,17 @@ I’m an Electronics and Communication Engineering student at S.A. Engineering C
 ## About me
 
 - I’m looking for internships in Flutter, React, full-stack development, and applied AI.
-- I led student project teams and won **first prize** with my team at the 24-hour hackathon hosted by K. Ramakrishnan College of Engineering, Trichy.
+- I led student project teams and collaborated on hackathon prototypes.
 - I enjoy building complete workflows, from an app’s interface and navigation to APIs and live device data.
+
+## Achievements
+
+- 🥇 **1st Prize** — 24-Hour National Hackathon, K. Ramakrishnan College
+- 🥇 **1st Prize** — Internal Hackathon, S.A. Engineering College
+- 🥇 **1st Prize** — ECE Project Expo, S.A. Engineering College
+- 🥈 **2nd Prize** — 36-Hour National Hackathon, New Prince
+- 🥈 **2nd Prize** — GENESYS 24-Hour Hackathon, SRM Ramapuram
+- 🥉 **3rd Prize** — 24-Hour Hackathon, Agni College of Technology
 
 ## Tech stack
 
